@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenGrid Energy Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>GreenGrid Energy</h1>
+            <p>Solar Farm Operations & Reliability Portal</p>
+        </div>
+        <div class="app-status">
+            <span class="dot"></span> Application Online
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Solar Operations Dashboard</h2>
+            <p>Monitor solar facility performance across India.</p>
+        </section>
+
+        <section class="summary">
+            <div class="card">
+                <h3>Total Facilities</h3>
+                <p>{{ total_facilities }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Generation</h3>
+                <p>{{ total_generation }} kW</p>
+            </div>
+
+            <div class="card">
+                <h3>Facilities Offline</h3>
+                <p>{{ offline_count }}</p>
+            </div>
+        </section>
+
+        <section class="facilities">
+            <h2>Solar Facility Details</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Solar Facility</th>
+                            <th>Generation</th>
+                            <th>Target</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for facility in facilities %}
+                        <tr>
+                            <td>{{ facility.name }}</td>
+                            <td>{{ facility.generation }} kW</td>
+                            <td>{{ facility.target }} kW</td>
+                            <td>
+                                <span class="status {{ facility.status|lower }}">
+                                    {{ facility.status }}
+                                </span>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="technical">
+            <h2>Application Information</h2>
+            <p>Application Version: <strong>{{ app_version }}</strong></p>
+            <p>Health Endpoint: <strong>/health</strong></p>
+            <p>Facilities API: <strong>/api/facilities</strong></p>
+        </section>
+    </main>
+
+    <footer>
+        GreenGrid Energy Pvt. Ltd. | Renewable Energy Operations
+    </footer>
+</body>
+</html>
