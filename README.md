@@ -32,3 +32,6 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python -m flask --app app run
+
+## Deployment Strategy
+The application is containerized and deployed through an automated pipeline.
