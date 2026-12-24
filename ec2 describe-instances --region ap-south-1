@@ -1,0 +1,986 @@
+{
+    "Vpcs": [
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0e17eb34d18ea44b1",
+                    "CidrBlock": "10.50.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid-Energy"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "greengrid"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-066a5fa6b5c433221",
+            "State": "available",
+            "CidrBlock": "10.50.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0f513a5ed3b1b1cfc",
+                    "CidrBlock": "172.31.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": true,
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-02e0243a951625fe9",
+            "State": "available",
+            "CidrBlock": "172.31.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0c8ce3bfe5cd327e2",
+                    "CidrBlock": "10.50.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "team-1"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "Training"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-029d21d9176bb320d",
+            "State": "available",
+            "CidrBlock": "10.50.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0ef089836163599b3",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Team",
+                    "Value": "GreenGrid-Team"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid-Energy"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "GreenGrid-VPC"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-086e9b8031a36ed38",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0261a5cb1b5e9afdb",
+                    "CidrBlock": "10.84.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-divya-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "Training"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "Divya"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0db9fb78d1352933a",
+            "State": "available",
+            "CidrBlock": "10.84.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-04f92cb8b802678aa",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "MediConnect-VPC"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-06762bacd17014a27",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0027e575d0713ae07",
+                    "CidrBlock": "10.20.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Environment",
+                    "Value": "training"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "team-01"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "greengrid"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0e67ed13a5e696b1f",
+            "State": "available",
+            "CidrBlock": "10.20.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-05eae7b2cdd83ad70",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "recruitment-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0e70559c84c1d05d4",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-01ebad5f12c34aad3",
+                    "CidrBlock": "10.20.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-yogesh-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-009fb13f69e9c8173",
+            "State": "available",
+            "CidrBlock": "10.20.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0771f0c46005601b5",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc08-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-05f73ac7a35c818f3",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-03996fc00631957dc",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "facilitycare-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0023634c2cb61f1cf",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-07150810677a8e5ec",
+                    "CidrBlock": "10.20.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "gg-p24-vpc"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "training"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "p24"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-02cfe838c661f9be2",
+            "State": "available",
+            "CidrBlock": "10.20.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0b1b8eb31e3dd45f8",
+                    "CidrBlock": "10.40.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "CinePass"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "jatinteam"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "cinepass-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-03a2688b36ee09956",
+            "State": "available",
+            "CidrBlock": "10.40.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-05208b4ed91e343e0",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "cinepass-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "CinePass"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-069889adf2441660b",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0dabc2cb1eddb84a7",
+                    "CidrBlock": "10.40.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "CinePass"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "cinepass-vpc"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "jatinteam"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-05d50ab17bc5bf6a7",
+            "State": "available",
+            "CidrBlock": "10.40.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0a4f642b661edd6c3",
+                    "CidrBlock": "10.50.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "training"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "participant33"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0c3367e1968063c32",
+            "State": "available",
+            "CidrBlock": "10.50.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-048a91b9ec4d8acce",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Environment",
+                    "Value": "Training"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengridn-vpc"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGridN"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "Team02"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0b620d95abf4ad1c9",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-08759c2b582c30eae",
+                    "CidrBlock": "10.42.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Lab",
+                    "Value": "smartcart-team01-868859238853"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "smartcart-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "SmartCart"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0b9f7f53961594364",
+            "State": "available",
+            "CidrBlock": "10.42.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0d1a6dadb61cd00f4",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "parkease-parkease-team-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0ac35ddd35ad900bd",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-00c5ab821c4d562bf",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "greengrid"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "greengrid-team"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0dd96d9eeec6ec9a9",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-02f4a2ef0ce675179",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "Team03"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "Training"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0b60b33d0a91003bc",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-05543044c6957d4b7",
+                    "CidrBlock": "10.60.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-dev-vpc"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "solo"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0c09974457304b1ea",
+            "State": "available",
+            "CidrBlock": "10.60.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-018f108e5cc92f3fe",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-vpc8-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-09006185e5e3189c2",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-07b02decfe6dd7c5e",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "main-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0e0b22e8804be7836",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-086c0105ae4baa409",
+                    "CidrBlock": "10.40.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Team",
+                    "Value": "Team-8"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-dev-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "GreenGrid-Energy"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-06b7e5d9b29cdebdc",
+            "State": "available",
+            "CidrBlock": "10.40.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0c5b4e95eeddd1a68",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "parkease-park_ease_team-vpc"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0377c85de70a7f822",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-06f7253a4563e28c1",
+                    "CidrBlock": "10.20.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "greengrid-dev-vpc"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                },
+                {
+                    "Key": "Team",
+                    "Value": "Individual"
+                },
+                {
+                    "Key": "ManagedBy",
+                    "Value": "Terraform"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "greengrid"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-06ef8f895e357114a",
+            "State": "available",
+            "CidrBlock": "10.20.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        },
+        {
+            "OwnerId": "868859238853",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-0a81f327e7664d413",
+                    "CidrBlock": "10.40.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "abc-domain-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "ABC-Domain-Lab"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "Training"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0b9b2d44a9639f4eb",
+            "State": "available",
+            "CidrBlock": "10.40.0.0/16",
+            "DhcpOptionsId": "dopt-0826ceb3aedc9d777"
+        }
+    ]
+}
